@@ -34,7 +34,7 @@ ROLES = {
     "role-worker": ("Edit", "luna"),
     "role-review": ("ReadOnly", "sol"),
 }
-ATTRIBUTION = "Generated-by: https://github.com/cgwalters/#llms"
+ATTRIBUTION = "Generated-by: AI"
 NOTICE = "> This text is LLM generated."
 NOTICE_EXEMPT = r"(^|/)(AGENTS|CLAUDE|SKILL)\.md$|^workflow/|^\.github/|^roles/"
 FORBIDDEN = [
